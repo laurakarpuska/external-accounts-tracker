@@ -1,0 +1,11 @@
+country_code,country,2019,2020,2021,2022,2023,2024,2025,2026,2027,latest_actual_annual_data,period_basis,methodology
+BRA,Brasil,-3.414,-1.641,-2.358,-2.150,-1.231,-2.988,-2.926,-2.391,-2.015,2025,calendar_year,"Balance of Payments and International Investment Position Manual, sixth edition (BPM6)"
+MEX,México,-0.297,2.397,-0.341,-1.023,-0.570,-0.915,-0.510,-0.319,-0.497,2025,calendar_year,"Balance of Payments and International Investment Position Manual, sixth edition (BPM6)"
+CHL,Chile,-5.217,-1.962,-7.292,-8.874,-3.103,-1.169,-1.217,-0.261,-1.489,2025,calendar_year,"Balance of Payments and International Investment Position Manual, sixth edition (BPM6)"
+COL,Colômbia,-4.584,-3.428,-5.635,-6.040,-2.267,-1.677,-2.419,-2.589,-3.377,2025,calendar_year,"Balance of Payments and International Investment Position Manual, sixth edition (BPM6)"
+PER,Peru,-0.703,0.633,-2.275,-4.053,0.473,2.360,3.510,4.008,3.011,2025,calendar_year,"Balance of Payments Manual, fifth edition (BPM5)"
+ARG,Argentina,-0.781,0.698,1.363,-0.626,-3.418,0.924,-1.139,0.583,0.595,2025,calendar_year,"Balance of Payments and International Investment Position Manual, sixth edition (BPM6)"
+ZAF,África do Sul,-2.604,1.969,3.732,-0.324,-1.086,-0.653,-0.461,-0.664,-0.862,2025,calendar_year,"Balance of Payments and International Investment Position Manual, sixth edition (BPM6)"
+IND,Índia,-0.883,0.918,-1.252,-2.056,-0.741,-0.610,-0.701,-1.516,-1.294,FY2025/26,April_to_March_fiscal_year; column_t=FY_t/t+1,"Balance of Payments and International Investment Position Manual, sixth edition (BPM6)"
+IDN,Indonésia,-2.706,-0.419,0.296,1.002,-0.149,-0.615,-0.087,-1.585,-0.957,2025,calendar_year,"Balance of Payments and International Investment Position Manual, sixth edition (BPM6)"
+TUR,Turquia,1.937,-4.248,-0.854,-5.047,-3.626,-0.998,-1.880,-2.853,-2.434,2025,calendar_year,"Balance of Payments and International Investment Position Manual, sixth edition (BPM6)"

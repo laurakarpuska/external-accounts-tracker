@@ -6,7 +6,8 @@ Acompanhamento das contas externas brasileiras: conta corrente, comércio exteri
 
 | Data de corte | Nota | Conteúdo |
 |---|---|---|
-| 18/11/2026 | [Box: external outlook for 2027](notes/2026-11-18-external-outlook-box.md) | Texto em inglês para o Year Ahead: petróleo, volumes, geopolítica, conta corrente e financiamento; fontes fora do box. |
+| 18/11/2026 | [Petróleo em volume e contas correntes de emergentes](notes/2026-11-18-oil-volumes-and-peers.md) | Produção e exportações físicas de petróleo em 2015–2025 e jan–set/2026; conta corrente de dez emergentes em 2019–2027, com projeções do FMI identificadas e séries em CSV. |
+| 18/11/2026 | [Box: external outlook for 2027](notes/2026-11-18-external-outlook-box.md) | Rascunho em revisão para o Year Ahead: petróleo, volumes, geopolítica, conta corrente e financiamento; fontes fora do box. |
 | 18/11/2026 | [2027: petróleo e geopolítica](notes/2026-11-18-2027-oil-geopolitics.md) | Premissa de Brent de US$89 para US$63, sensibilidade de receita e volume, Golfo, diesel, China e acesso a mercados; projeções públicas com data e horizonte. |
 | 18/11/2026 | [Brasil: contas externas e agenda para 2027](notes/2026-11-18-catch-up.md) | Séries revisadas do BC, composição do financiamento, comércio e geopolítica, Europa, comparação internacional e hipótese de trabalho para 2027. |
 
@@ -31,6 +32,7 @@ Acompanhamento das contas externas brasileiras: conta corrente, comércio exteri
 
 - [Banco Central do Brasil — Estatísticas do setor externo](https://www.bcb.gov.br/estatisticas/estatisticassetorexterno)
 - [Banco Central do Brasil — Dados abertos](https://dadosabertos.bcb.gov.br/)
+- [ANP — Dados estatísticos](https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-estatisticos/)
 - [MDIC — Comex Stat](https://comexstat.mdic.gov.br/)
 - [FGV/IBRE — Icomex](https://portalibre.fgv.br/icomex)
 - [FMI — World Economic Outlook](https://data.imf.org/datasets/WEO)
