@@ -1,0 +1,38 @@
+# External Accounts Tracker
+
+Acompanhamento das contas externas brasileiras: conta corrente, comércio exterior, financiamento e comparação internacional.
+
+## Notas
+
+| Data de corte | Nota | Conteúdo |
+|---|---|---|
+| 18/11/2026 | [Brasil: contas externas e agenda para 2027](notes/2026-11-18-catch-up.md) | Séries revisadas do BC, composição do financiamento, comércio e geopolítica, Europa, comparação internacional e hipótese de trabalho para 2027. |
+
+## Organização da análise
+
+1. **Conta corrente:** bens, serviços, renda primária e renda secundária; valores em dólares e em proporção do PIB.
+2. **Financiamento:** investimento direto no país e no exterior, carteira e demais fluxos; distinguir registros contábeis de movimentação cambial.
+3. **Comércio:** preços, volumes, produtos e parceiros; separar petróleo e derivados dos demais bens.
+4. **Contexto internacional:** tarifas, acordos, regras de acesso a mercados e comparação entre países.
+5. **Perspectivas:** hipóteses econômicas explícitas e identificação dos indicadores que poderiam confirmá-las ou contrariá-las.
+
+## Convenções
+
+- Cada nota registra sua data de corte, as competências dos dados e os links das fontes.
+- Valores realizados e projeções são identificados separadamente. As projeções de BC e FMI não constituem projeções próprias do projeto.
+- A balança comercial do BC e a balança aduaneira do MDIC seguem conceitos diferentes; a passagem entre elas exige ajustes.
+- A conta capital estrita é distinta da conta financeira.
+- Séries históricas podem ser revisadas. Uma atualização deve registrar a nova data de consulta e as mudanças relevantes, preservando a nota datada anterior.
+- As notas são documentos de pesquisa baseados em fontes públicas. A estrutura inicial contém documentação em Markdown; ainda não inclui rotina automática de coleta ou modelo de projeção.
+
+## Fontes principais
+
+- [Banco Central do Brasil — Estatísticas do setor externo](https://www.bcb.gov.br/estatisticas/estatisticassetorexterno)
+- [Banco Central do Brasil — Dados abertos](https://dadosabertos.bcb.gov.br/)
+- [MDIC — Comex Stat](https://comexstat.mdic.gov.br/)
+- [FGV/IBRE — Icomex](https://portalibre.fgv.br/icomex)
+- [FMI — World Economic Outlook](https://data.imf.org/datasets/WEO)
+- [BCE — Estatísticas](https://www.ecb.europa.eu/stats/html/index.en.html)
+- [Eurostat](https://ec.europa.eu/eurostat/)
+
+Os links específicos e as séries usadas em cada análise estão na própria nota.
