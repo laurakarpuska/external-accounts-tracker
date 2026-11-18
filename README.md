@@ -6,6 +6,7 @@ Acompanhamento das contas externas brasileiras: conta corrente, comércio exteri
 
 | Data de corte | Nota | Conteúdo |
 |---|---|---|
+| 18/11/2026 | [2027: petróleo e geopolítica](notes/2026-11-18-2027-oil-geopolitics.md) | Premissa de Brent de US$89 para US$63, sensibilidade de receita e volume, Golfo, diesel, China e acesso a mercados; projeções públicas com data e horizonte. |
 | 18/11/2026 | [Brasil: contas externas e agenda para 2027](notes/2026-11-18-catch-up.md) | Séries revisadas do BC, composição do financiamento, comércio e geopolítica, Europa, comparação internacional e hipótese de trabalho para 2027. |
 
 ## Organização da análise
@@ -19,11 +20,11 @@ Acompanhamento das contas externas brasileiras: conta corrente, comércio exteri
 ## Convenções
 
 - Cada nota registra sua data de corte, as competências dos dados e os links das fontes.
-- Valores realizados e projeções são identificados separadamente. As projeções de BC e FMI não constituem projeções próprias do projeto.
+- Valores realizados, projeções de terceiros e exercícios de sensibilidade são identificados separadamente. Projeções de BC, FMI, bancos e outras instituições não constituem projeções próprias do projeto; data, horizonte e origem devem ser registrados.
 - A balança comercial do BC e a balança aduaneira do MDIC seguem conceitos diferentes; a passagem entre elas exige ajustes.
 - A conta capital estrita é distinta da conta financeira.
 - Séries históricas podem ser revisadas. Uma atualização deve registrar a nova data de consulta e as mudanças relevantes, preservando a nota datada anterior.
-- As notas são documentos de pesquisa baseados em fontes públicas. A estrutura inicial contém documentação em Markdown; ainda não inclui rotina automática de coleta ou modelo de projeção.
+- As notas são documentos de pesquisa apoiados em fontes públicas e em premissas explicitamente fornecidas pela autora. Quando a fonte original de uma premissa não foi recuperada, isso é indicado. A estrutura contém documentação em Markdown; ainda não inclui rotina automática de coleta ou modelo de projeção.
 
 ## Fontes principais
 
