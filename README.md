@@ -6,6 +6,7 @@ Acompanhamento das contas externas brasileiras: conta corrente, comércio exteri
 
 | Data de corte | Nota | Conteúdo |
 |---|---|---|
+| 18/11/2026 | [Box: external outlook for 2027](notes/2026-11-18-external-outlook-box.md) | Texto em inglês para o Year Ahead: petróleo, volumes, geopolítica, conta corrente e financiamento; fontes fora do box. |
 | 18/11/2026 | [2027: petróleo e geopolítica](notes/2026-11-18-2027-oil-geopolitics.md) | Premissa de Brent de US$89 para US$63, sensibilidade de receita e volume, Golfo, diesel, China e acesso a mercados; projeções públicas com data e horizonte. |
 | 18/11/2026 | [Brasil: contas externas e agenda para 2027](notes/2026-11-18-catch-up.md) | Séries revisadas do BC, composição do financiamento, comércio e geopolítica, Europa, comparação internacional e hipótese de trabalho para 2027. |
 
