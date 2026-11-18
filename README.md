@@ -6,6 +6,7 @@ Acompanhamento das contas externas brasileiras: conta corrente, comércio exteri
 
 | Data de corte | Nota | Conteúdo |
 |---|---|---|
+| 18/11/2026 | [Exercício de projeção para 2027](notes/2026-11-18-projection-exercise.md) | Fechamento de 2026 e cenário 2027: desaceleração das importações, Brent US$63, volumes de petróleo, serviços, renda e IDP; hipóteses editáveis e cálculo reproduzível. |
 | 18/11/2026 | [Petróleo em volume e contas correntes de emergentes](notes/2026-11-18-oil-volumes-and-peers.md) | Produção e exportações físicas de petróleo em 2015–2025 e jan–set/2026; conta corrente de dez emergentes em 2019–2027, com projeções do FMI identificadas e séries em CSV. |
 | 18/11/2026 | [Box: external outlook for 2027](notes/2026-11-18-external-outlook-box.md) | Rascunho em revisão para o Year Ahead: petróleo, volumes, geopolítica, conta corrente e financiamento; fontes fora do box. |
 | 18/11/2026 | [2027: petróleo e geopolítica](notes/2026-11-18-2027-oil-geopolitics.md) | Premissa de Brent de US$89 para US$63, sensibilidade de receita e volume, Golfo, diesel, China e acesso a mercados; projeções públicas com data e horizonte. |
@@ -26,7 +27,19 @@ Acompanhamento das contas externas brasileiras: conta corrente, comércio exteri
 - A balança comercial do BC e a balança aduaneira do MDIC seguem conceitos diferentes; a passagem entre elas exige ajustes.
 - A conta capital estrita é distinta da conta financeira.
 - Séries históricas podem ser revisadas. Uma atualização deve registrar a nova data de consulta e as mudanças relevantes, preservando a nota datada anterior.
-- As notas são documentos de pesquisa apoiados em fontes públicas e em premissas explicitamente fornecidas pela autora. Quando a fonte original de uma premissa não foi recuperada, isso é indicado. A estrutura contém documentação em Markdown; ainda não inclui rotina automática de coleta ou modelo de projeção.
+- As notas são documentos de pesquisa apoiados em fontes públicas e em premissas explicitamente fornecidas pela autora. Quando a fonte original de uma premissa não foi recuperada, isso é indicado. A estrutura contém documentação em Markdown, séries e um exercício contábil de projeção com hipóteses editáveis. Ainda não inclui rotina automática de coleta nem modelo econométrico estimado.
+
+## Exercício de projeção
+
+A [nota de projeção](notes/2026-11-18-projection-exercise.md) apresenta o cenário, as hipóteses e suas sensibilidades. O modelo separa observações, fechamento estimado de 2026 e projeções condicionais de 2027. Somente o Brent US$89/US$63 é atribuído à premissa JPMorgan fornecida pela autora; os demais números são hipóteses próprias de trabalho.
+
+Para reproduzir os resultados com Python, sem dependências externas ou consultas de rede:
+
+```bash
+python scripts/project_external_accounts.py
+```
+
+As entradas estão em `data/2026-11-18-projection-inputs.json`. O comando atualiza `data/2026-11-18-projection-results.json` e as [tabelas calculadas](notes/2026-11-18-projection-tables.md). A nota é uma fotografia datada: mudanças de dados ou hipóteses exigem revisar seu texto e registrar uma nova data de corte.
 
 ## Fontes principais
 

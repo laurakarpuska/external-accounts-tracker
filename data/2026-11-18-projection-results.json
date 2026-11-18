@@ -1,0 +1,464 @@
+{
+  "metadata": {
+    "as_of": "2026-11-18",
+    "latest_bcb_observation": "2026-09",
+    "latest_anp_observation": "2026-09",
+    "anp_vintage": "2026-10-29",
+    "units": "USD billions except physical barrels, Brent USD/barrel, exchange BRL/USD, growth rates as fractions, and ratios explicitly labelled percent",
+    "status": "Working projection exercise; not official JPMorgan, BCB, ANP, Petrobras or IMF trade forecasts",
+    "jpm_scope": "Only annual Brent 89 in2026 and63 in2027 is attributed to JPMorgan, as supplied by Laura; all other forecast inputs are own working assumptions."
+  },
+  "historical_2025": {
+    "goods_exports": 350.5008,
+    "goods_imports": 290.7722,
+    "goods_balance": 59.7284,
+    "services": -52.2423,
+    "primary_income": -80.44,
+    "secondary_income": 5.5492,
+    "current_account": -67.405,
+    "idp": 85.0444,
+    "current_account_pct_gdp": -2.96,
+    "idp_pct_gdp": 3.73
+  },
+  "baseline_2026": {
+    "goods_exports": 385.0,
+    "goods_imports": 306.0,
+    "services": -58.0,
+    "primary_income": -87.0,
+    "secondary_income": 6.0,
+    "idp": 88.0,
+    "gdp_usd_bn": 2654.761,
+    "oil": {
+      "crude_exports": {
+        "usd_bn": 63.3326469300587,
+        "barrels": 819708531.9136949,
+        "mbd": 2.2457767997635476,
+        "unit_value_usd_per_barrel": 77.26239811387842
+      },
+      "crude_imports": {
+        "usd_bn": 7.176888874,
+        "barrels": 77970375.86907414,
+        "mbd": 0.21361746813444968,
+        "unit_value_usd_per_barrel": 92.04635470850171
+      },
+      "products_exports": {
+        "usd_bn": 15.412402663,
+        "barrels": 146207362.59432936,
+        "mbd": 0.40056811669679276,
+        "unit_value_usd_per_barrel": 105.41468219875932
+      },
+      "products_imports": {
+        "usd_bn": 23.790082806,
+        "barrels": 218271863.37705863,
+        "mbd": 0.5980051051426263,
+        "unit_value_usd_per_barrel": 108.99289738001315
+      }
+    },
+    "other_exports_including_bp_adjustments": 306.2549504069413,
+    "other_imports_including_bp_adjustments": 275.03302831999997,
+    "oil_balance": 47.7780779130587,
+    "other_goods_balance": 31.221922086941333,
+    "closing_calculation": {
+      "goods_exports": {
+        "q3_yoy_factor": 1.0908858531408343,
+        "unrounded_2026": 384.8837803968834,
+        "rounded_2026": 385.0,
+        "implied_q4_2026": 99.19319999999999
+      },
+      "goods_imports": {
+        "q3_yoy_factor": 1.051934991515596,
+        "unrounded_2026": 306.00587152880945,
+        "rounded_2026": 306.0,
+        "implied_q4_2026": 75.09039999999999
+      },
+      "services": {
+        "q3_yoy_factor": 1.1646070444907535,
+        "unrounded_2026": -58.268649839699215,
+        "rounded_2026": -58.0,
+        "implied_q4_2026": -14.0184
+      },
+      "primary_income": {
+        "q3_yoy_factor": 1.1478379486983812,
+        "unrounded_2026": -87.21793353683547,
+        "rounded_2026": -87.0,
+        "implied_q4_2026": -22.97
+      }
+    },
+    "oil_q4_estimate": {
+      "crude_exports": {
+        "barrels": 256225902.50881022,
+        "unit_value_usd_per_barrel": 79.32310230953267,
+        "usd_bn": 20.324633479058697
+      },
+      "crude_imports": {
+        "barrels": 20070243.14152927,
+        "unit_value_usd_per_barrel": 96.17238114101524,
+        "usd_bn": 1.930203073
+      },
+      "products_exports": {
+        "barrels": 36578245.88975969,
+        "unit_value_usd_per_barrel": 112.29087776321974,
+        "usd_bn": 4.107403338
+      },
+      "products_imports": {
+        "barrels": 59245827.598851345,
+        "unit_value_usd_per_barrel": 121.62406019187253,
+        "usd_bn": 7.205718101999999
+      }
+    },
+    "goods_balance": 79.0,
+    "current_account": -60.0,
+    "current_account_pct_gdp": -2.2600904563536983,
+    "idp_pct_gdp": 3.3147993359854238
+  },
+  "central_2027": {
+    "services": -56.0,
+    "primary_income": -84.0,
+    "secondary_income": 6.0,
+    "idp": 85.0,
+    "oil": {
+      "crude_exports": {
+        "barrels": 901679385.1050644,
+        "mbd": 2.4703544797399024,
+        "unit_value_usd_per_barrel": 54.691360462633035,
+        "usd_bn": 49.31407227250639,
+        "volume_growth": 0.1,
+        "usd_price_growth": -0.2921348314606742
+      },
+      "crude_imports": {
+        "barrels": 77970375.86907414,
+        "mbd": 0.21361746813444968,
+        "unit_value_usd_per_barrel": 65.15640838916413,
+        "usd_bn": 5.080269652382022,
+        "volume_growth": 0.0,
+        "usd_price_growth": -0.2921348314606742
+      },
+      "products_exports": {
+        "barrels": 146207362.59432936,
+        "mbd": 0.40056811669679276,
+        "unit_value_usd_per_barrel": 74.61938178114424,
+        "usd_bn": 10.90990300864045,
+        "volume_growth": 0.0,
+        "usd_price_growth": -0.2921348314606742
+      },
+      "products_imports": {
+        "barrels": 218271863.37705863,
+        "mbd": 0.5980051051426263,
+        "unit_value_usd_per_barrel": 77.15227567349245,
+        "usd_bn": 16.840170975033708,
+        "volume_growth": 0.0,
+        "usd_price_growth": -0.2921348314606742
+      }
+    },
+    "other_exports_including_bp_adjustments": 312.3800494150801,
+    "goods_exports": 372.604024696227,
+    "other_imports_including_bp_adjustments": 277.7833586032,
+    "goods_imports": 299.7037992306157,
+    "oil_balance": 38.303534653731106,
+    "other_goods_balance": 34.59669081188014,
+    "gdp_brl_bn": 14509.4757255,
+    "gdp_usd_bn": 2686.939949166667,
+    "assumptions": {
+      "brent_2026": 89.0,
+      "brent_2027": 63.0,
+      "crude_export_volume_growth": 0.1,
+      "crude_import_volume_growth": 0.0,
+      "products_export_volume_growth": 0.0,
+      "products_import_volume_growth": 0.0,
+      "crude_price_beta": 1.0,
+      "products_export_price_beta": 1.0,
+      "products_import_price_beta": 1.0,
+      "products_import_price_growth_override": null,
+      "other_exports_volume_growth": 0.02,
+      "other_imports_volume_growth": 0.01,
+      "other_exports_usd_price_growth": 0.0,
+      "other_imports_usd_price_growth": 0.0,
+      "services": -56.0,
+      "primary_income": -84.0,
+      "secondary_income": 6.0,
+      "idp": 85.0,
+      "real_gdp_growth": 0.01,
+      "gdp_deflator_growth": 0.05,
+      "average_brl_per_usd": 5.4
+    },
+    "goods_balance": 72.9002254656113,
+    "current_account": -61.0997745343887,
+    "current_account_pct_gdp": -2.2739538542101885,
+    "idp_pct_gdp": 3.1634499321937612
+  },
+  "bridge_2027_minus_2026_usd_bn": {
+    "oil_balance": -9.474543259327596,
+    "other_goods_balance": 3.3747687249388036,
+    "services": 2.0,
+    "primary_income": 3.0,
+    "secondary_income": 0.0
+  },
+  "sensitivities_partial": [
+    {
+      "label": "Demais importações: volume -2%",
+      "goods_exports": 372.604024696227,
+      "goods_imports": 291.45280838101564,
+      "goods_balance": 81.15121631521134,
+      "current_account": -52.84878368478866,
+      "current_account_pct_gdp": -1.9668762489902052,
+      "gdp_usd_bn": 2686.939949166667,
+      "overrides": {
+        "other_imports_volume_growth": -0.02
+      },
+      "current_account_change_from_central": 8.250990849600043
+    },
+    {
+      "label": "Central",
+      "goods_exports": 372.604024696227,
+      "goods_imports": 299.7037992306157,
+      "goods_balance": 72.9002254656113,
+      "current_account": -61.0997745343887,
+      "current_account_pct_gdp": -2.2739538542101885,
+      "gdp_usd_bn": 2686.939949166667,
+      "overrides": {},
+      "current_account_change_from_central": 0.0
+    },
+    {
+      "label": "Demais importações: volume +3%",
+      "goods_exports": 372.604024696227,
+      "goods_imports": 305.20445979701566,
+      "goods_balance": 67.39956489921133,
+      "current_account": -66.60043510078867,
+      "current_account_pct_gdp": -2.4786722576901754,
+      "gdp_usd_bn": 2686.939949166667,
+      "overrides": {
+        "other_imports_volume_growth": 0.03
+      },
+      "current_account_change_from_central": -5.500660566399972
+    },
+    {
+      "label": "Brent US$55",
+      "goods_exports": 364.9565357716369,
+      "goods_imports": 296.9202512144359,
+      "goods_balance": 68.03628455720099,
+      "current_account": -65.96371544279901,
+      "current_account_pct_gdp": -2.454975425232601,
+      "gdp_usd_bn": 2686.939949166667,
+      "overrides": {
+        "brent_2027": 55
+      },
+      "current_account_change_from_central": -4.863940908410314
+    },
+    {
+      "label": "Brent US$75",
+      "goods_exports": 384.0752580831121,
+      "goods_imports": 303.8791212548854,
+      "goods_balance": 80.19613682822671,
+      "current_account": -53.80386317177329,
+      "current_account_pct_gdp": -2.0024214976765715,
+      "gdp_usd_bn": 2686.939949166667,
+      "overrides": {
+        "brent_2027": 75
+      },
+      "current_account_change_from_central": 7.2959113626154135
+    },
+    {
+      "label": "Volume de bruto exportado +5%",
+      "goods_exports": 370.3624759565676,
+      "goods_imports": 299.7037992306157,
+      "goods_balance": 70.65867672595192,
+      "current_account": -63.34132327404808,
+      "current_account_pct_gdp": -2.3573777037217707,
+      "gdp_usd_bn": 2686.939949166667,
+      "overrides": {
+        "crude_export_volume_growth": 0.05
+      },
+      "current_account_change_from_central": -2.241548739659379
+    },
+    {
+      "label": "Volume de bruto exportado +15%",
+      "goods_exports": 374.84557343588637,
+      "goods_imports": 299.7037992306157,
+      "goods_balance": 75.14177420527068,
+      "current_account": -58.85822579472932,
+      "current_account_pct_gdp": -2.1905300046986067,
+      "gdp_usd_bn": 2686.939949166667,
+      "overrides": {
+        "crude_export_volume_growth": 0.15
+      },
+      "current_account_change_from_central": 2.241548739659379
+    },
+    {
+      "label": "Serviços e renda primária sem melhora",
+      "goods_exports": 372.604024696227,
+      "goods_imports": 299.7037992306157,
+      "goods_balance": 72.9002254656113,
+      "current_account": -66.0997745343887,
+      "current_account_pct_gdp": -2.460039144339233,
+      "gdp_usd_bn": 2686.939949166667,
+      "overrides": {
+        "services": -58.0,
+        "primary_income": -87.0
+      },
+      "current_account_change_from_central": -5.0
+    },
+    {
+      "label": "Preço de derivados importados cai apenas 15%",
+      "goods_exports": 372.604024696227,
+      "goods_imports": 303.085198640682,
+      "goods_balance": 69.51882605554499,
+      "current_account": -64.48117394445501,
+      "current_account_pct_gdp": -2.3997995922630624,
+      "gdp_usd_bn": 2686.939949166667,
+      "overrides": {
+        "products_import_price_growth_override": -0.15
+      },
+      "current_account_change_from_central": -3.381399410066308
+    },
+    {
+      "label": "Preço das demais exportações -2%",
+      "goods_exports": 366.3564237079254,
+      "goods_imports": 299.7037992306157,
+      "goods_balance": 66.6526244773097,
+      "current_account": -67.3473755226903,
+      "current_account_pct_gdp": -2.5064711827139106,
+      "gdp_usd_bn": 2686.939949166667,
+      "overrides": {
+        "other_exports_usd_price_growth": -0.02
+      },
+      "current_account_change_from_central": -6.247600988301599
+    },
+    {
+      "label": "Preço das demais exportações +2%",
+      "goods_exports": 378.8516256845286,
+      "goods_imports": 299.7037992306157,
+      "goods_balance": 79.1478264539129,
+      "current_account": -54.8521735460871,
+      "current_account_pct_gdp": -2.041436525706467,
+      "gdp_usd_bn": 2686.939949166667,
+      "overrides": {
+        "other_exports_usd_price_growth": 0.02
+      },
+      "current_account_change_from_central": 6.247600988301599
+    }
+  ],
+  "sensitivity_grid_partial": [
+    {
+      "brent": 55,
+      "other_imports_volume_growth": -0.02,
+      "current_account": -57.71272459319897,
+      "current_account_pct_gdp": -2.1478978200126178
+    },
+    {
+      "brent": 55,
+      "other_imports_volume_growth": 0.01,
+      "current_account": -65.96371544279901,
+      "current_account_pct_gdp": -2.454975425232601
+    },
+    {
+      "brent": 55,
+      "other_imports_volume_growth": 0.03,
+      "current_account": -71.46437600919899,
+      "current_account_pct_gdp": -2.659693828712588
+    },
+    {
+      "brent": 63,
+      "other_imports_volume_growth": -0.02,
+      "current_account": -52.84878368478866,
+      "current_account_pct_gdp": -1.9668762489902052
+    },
+    {
+      "brent": 63,
+      "other_imports_volume_growth": 0.01,
+      "current_account": -61.0997745343887,
+      "current_account_pct_gdp": -2.2739538542101885
+    },
+    {
+      "brent": 63,
+      "other_imports_volume_growth": 0.03,
+      "current_account": -66.60043510078867,
+      "current_account_pct_gdp": -2.4786722576901754
+    },
+    {
+      "brent": 75,
+      "other_imports_volume_growth": -0.02,
+      "current_account": -45.55287232217324,
+      "current_account_pct_gdp": -1.6953438924565882
+    },
+    {
+      "brent": 75,
+      "other_imports_volume_growth": 0.01,
+      "current_account": -53.80386317177329,
+      "current_account_pct_gdp": -2.0024214976765715
+    },
+    {
+      "brent": 75,
+      "other_imports_volume_growth": 0.03,
+      "current_account": -59.30452373817326,
+      "current_account_pct_gdp": -2.2071399011565584
+    }
+  ],
+  "oil_split_baseline_sensitivity": {
+    "label": "Q4 bruto repete volume Q3; agregado BP2026 fixo",
+    "goods_exports": 373.71619998907346,
+    "goods_imports": 299.7037992306157,
+    "goods_balance": 74.01240075845777,
+    "current_account": -59.98759924154223,
+    "current_account_pct_gdp": -2.2325619618014505,
+    "gdp_usd_bn": 2686.939949166667
+  },
+  "published_comparators": {
+    "bcb_september_2026": {
+      "2026": {
+        "goods_exports": 384,
+        "goods_imports": 308,
+        "goods_balance": 75,
+        "services": -56,
+        "primary_income": -85,
+        "current_account": -60,
+        "idp": 75,
+        "travel": -15,
+        "transport": -15,
+        "interest": -32,
+        "profits_dividends": -53,
+        "portfolio_liabilities": 15
+      },
+      "2027": {
+        "goods_exports": 395,
+        "goods_imports": 319,
+        "goods_balance": 77,
+        "services": -54,
+        "primary_income": -83,
+        "current_account": -55,
+        "idp": 75,
+        "travel": -14,
+        "transport": -14,
+        "interest": -33,
+        "profits_dividends": -50,
+        "portfolio_liabilities": 7
+      }
+    },
+    "bcb_percent_gdp": {
+      "2026": -2.3,
+      "2027": -2.0
+    },
+    "focus_2026_11_13": {
+      "2026": {
+        "gdp_growth_percent": 1.72,
+        "ipca_percent": 5.11,
+        "selic_year_end_percent": 13.75,
+        "exchange_december": 5.4,
+        "current_account": -60.0,
+        "idp": 85.0
+      },
+      "2027": {
+        "gdp_growth_percent": 1.02,
+        "ipca_percent": 5.0,
+        "selic_year_end_percent": 12.75,
+        "exchange_december": 5.45,
+        "current_account": -58.9,
+        "idp": 80.0
+      }
+    }
+  },
+  "checks": {
+    "goods_identity": "passed",
+    "current_account_bridge": "passed",
+    "oil_value_volume_price": "passed"
+  }
+}

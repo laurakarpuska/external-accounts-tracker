@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "as_of": "2026-11-18",
+    "latest_bcb_observation": "2026-09",
+    "latest_anp_observation": "2026-09",
+    "anp_vintage": "2026-10-29",
+    "units": "USD billions except physical barrels, Brent USD/barrel, exchange BRL/USD, growth rates as fractions, and ratios explicitly labelled percent",
+    "status": "Working projection exercise; not official JPMorgan, BCB, ANP, Petrobras or IMF trade forecasts",
+    "jpm_scope": "Only annual Brent 89 in2026 and63 in2027 is attributed to JPMorgan, as supplied by Laura; all other forecast inputs are own working assumptions."
+  },
+  "historical_2025": {
+    "goods_exports": 350.5008,
+    "goods_imports": 290.7722,
+    "goods_balance": 59.7284,
+    "services": -52.2423,
+    "primary_income": -80.44,
+    "secondary_income": 5.5492,
+    "current_account": -67.405,
+    "idp": 85.0444,
+    "current_account_pct_gdp": -2.96,
+    "idp_pct_gdp": 3.73
+  },
+  "bcb_closing_calibration_2026": {
+    "goods_exports": {
+      "2026_jan_sep_actual": 285.8068,
+      "2025_q4_actual": 90.8225,
+      "2025_q3_actual": 92.7174,
+      "2026_q3_actual": 101.1441
+    },
+    "goods_imports": {
+      "2026_jan_sep_actual": 230.9096,
+      "2025_q4_actual": 71.3887,
+      "2025_q3_actual": 78.5559,
+      "2026_q3_actual": 82.6357
+    },
+    "services": {
+      "2026_jan_sep_actual": -43.9816,
+      "2025_q4_actual": -12.2677,
+      "2025_q3_actual": -13.7242,
+      "2026_q3_actual": -15.9833
+    },
+    "primary_income": {
+      "2026_jan_sep_actual": -64.03,
+      "2025_q4_actual": -20.2014,
+      "2025_q3_actual": -20.9662,
+      "2026_q3_actual": -24.0658
+    }
+  },
+  "bcb_closing_judgment_2026": {
+    "secondary_income": 6.0,
+    "idp": 88.0
+  },
+  "oil_observed_jan_sep_2026": {
+    "crude_exports": {
+      "barrels": 563482629.4048846,
+      "usd_fob": 43008013451,
+      "usd_per_barrel": 76.32535806192003,
+      "mbd": 2.0640389355490276,
+      "days": 273
+    },
+    "crude_imports": {
+      "barrels": 57900132.727544874,
+      "usd_fob": 5246685801,
+      "usd_per_barrel": 90.61612735308964,
+      "mbd": 0.21208839826939513,
+      "days": 273
+    },
+    "products_exports": {
+      "barrels": 109629116.70456968,
+      "usd_fob": 11304999325,
+      "usd_per_barrel": 103.1204087456519,
+      "mbd": 0.4015718560606948,
+      "days": 273
+    },
+    "products_imports": {
+      "barrels": 159026035.77820727,
+      "usd_fob": 16584364704,
+      "usd_per_barrel": 104.28710382449653,
+      "mbd": 0.5825129515685248,
+      "days": 273
+    }
+  },
+  "oil_observed_q3_2026": {
+    "crude_exports": {
+      "barrels": 198132169.8900734,
+      "usd_fob": 15716458383.0,
+      "days": 92
+    },
+    "crude_imports": {
+      "barrels": 20070243.14152927,
+      "usd_fob": 1930203073.0,
+      "days": 92
+    },
+    "products_exports": {
+      "barrels": 36578245.88975969,
+      "usd_fob": 4107403338.0,
+      "days": 92
+    },
+    "products_imports": {
+      "barrels": 59245827.59885135,
+      "usd_fob": 7205718102.0,
+      "days": 92
+    }
+  },
+  "oil_q4_2026_assumptions": {
+    "days": 92,
+    "crude_export_barrels_per_day": 2785064.157704459,
+    "method": "Crude export volume: September daily rate through Q4; other volumes: Q3; all unit values: Q3 weighted average. This is an estimate, not observed Q4."
+  },
+  "gdp_2026_anchor": {
+    "usd_billions": 2654.761,
+    "brl_billions": 13681.731,
+    "source": "IMF WEO October2026, approximate level anchor; not the GDP growth forecast adopted in2027."
+  },
+  "assumptions_2027": {
+    "brent_2026": 89.0,
+    "brent_2027": 63.0,
+    "crude_export_volume_growth": 0.1,
+    "crude_import_volume_growth": 0.0,
+    "products_export_volume_growth": 0.0,
+    "products_import_volume_growth": 0.0,
+    "crude_price_beta": 1.0,
+    "products_export_price_beta": 1.0,
+    "products_import_price_beta": 1.0,
+    "products_import_price_growth_override": null,
+    "other_exports_volume_growth": 0.02,
+    "other_imports_volume_growth": 0.01,
+    "other_exports_usd_price_growth": 0.0,
+    "other_imports_usd_price_growth": 0.0,
+    "services": -56.0,
+    "primary_income": -84.0,
+    "secondary_income": 6.0,
+    "idp": 85.0,
+    "real_gdp_growth": 0.01,
+    "gdp_deflator_growth": 0.05,
+    "average_brl_per_usd": 5.4
+  },
+  "published_comparators": {
+    "bcb_september_2026": {
+      "2026": {
+        "goods_exports": 384,
+        "goods_imports": 308,
+        "goods_balance": 75,
+        "services": -56,
+        "primary_income": -85,
+        "current_account": -60,
+        "idp": 75,
+        "travel": -15,
+        "transport": -15,
+        "interest": -32,
+        "profits_dividends": -53,
+        "portfolio_liabilities": 15
+      },
+      "2027": {
+        "goods_exports": 395,
+        "goods_imports": 319,
+        "goods_balance": 77,
+        "services": -54,
+        "primary_income": -83,
+        "current_account": -55,
+        "idp": 75,
+        "travel": -14,
+        "transport": -14,
+        "interest": -33,
+        "profits_dividends": -50,
+        "portfolio_liabilities": 7
+      }
+    },
+    "bcb_percent_gdp": {
+      "2026": -2.3,
+      "2027": -2.0
+    },
+    "focus_2026_11_13": {
+      "2026": {
+        "gdp_growth_percent": 1.72,
+        "ipca_percent": 5.11,
+        "selic_year_end_percent": 13.75,
+        "exchange_december": 5.4,
+        "current_account": -60.0,
+        "idp": 85.0
+      },
+      "2027": {
+        "gdp_growth_percent": 1.02,
+        "ipca_percent": 5.0,
+        "selic_year_end_percent": 12.75,
+        "exchange_december": 5.45,
+        "current_account": -58.9,
+        "idp": 80.0
+      }
+    }
+  },
+  "definitions": {
+    "four_disjoint_flows": "Gross crude exports/imports and gross petroleum-products exports/imports; no summation of a category and its own subtotal.",
+    "units": "Physical barrels exactly as published by ANP, not tonnes converted by an assumed factor. USD FOB. Unit values = aggregate USD / aggregate barrels.",
+    "crude": "Crude oil including condensate; excludes natural gas and separate natural-gas liquids production statistics.",
+    "products": "ANP DERIVADOS TOTAL, including energy and non-energy products. Export historical series includes aircraft and ship fuels. This aggregate is not a pure price index.",
+    "scope_exclusions": "Natural gas and ethanol are separate workbook blocks and are not added to this petroleum exercise.",
+    "bp_bridge": "These are ANP/customs flows, not a complete BPM6 trade breakdown. When embedded in BP goods totals, retain an explicit residual called other goods plus BP adjustments."
+  },
+  "sources": {
+    "bcb_external_statistics": "https://www.bcb.gov.br/estatisticas/estatisticassetorexterno",
+    "bcb_rpm_september_2026": "https://aprendervalor.bcb.gov.br/content/ri/relatorioinflacao/202609/rpm202609p.pdf",
+    "focus_2026_11_13": "https://www.bcb.gov.br/content/focus/focus/R20261113.pdf",
+    "imf_weo": "https://data.imf.org/datasets/WEO",
+    "imf_weo_workbook": "https://data.imf.org/-/media/iData/External-Storage/Documents/0FA3DC49A04D446E9D69DBEB29979E1C/en/WEOOct2026all.xlsx",
+    "anp_workbook": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-estatisticos/de/ie/importacoes-exportacoes-b.xlsx",
+    "anp_portal": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-estatisticos/",
+    "anp_crude_raw_csv": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/ie/petroleo/importacoes-exportacoes-petroleo-2000-2025.csv",
+    "anp_crude_metadata": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/ie/petroleo/metadados-importacao-exportacao-petroleo-1.pdf",
+    "petrobras_guidance_2026_11_10": "https://agencia.petrobras.com.br/w/negocio/petrobras-atualiza-proje%C3%A7%C3%B5es-operacionais-e-financeiras-para-2026",
+    "petrobras_operations_2026_10_28": "https://agencia.petrobras.com.br/w/negocio/produ%C3%A7%C3%A3o-pr%C3%B3pria-de-%C3%B3leo-e-g%C3%A1s-da-petrobras-atinge-novo-recorde-com-crescimento-de-11-7-em-um-ano",
+    "petrobras_p78_2026_11_03": "https://agencia.petrobras.com.br/w/negocio/plataforma-p-78-b%C3%BAzios-6-atinge-topo-de-produ%C3%A7%C3%A3o-com-180-mil-barris-por-dia",
+    "icomex_2026_11_13": "https://portalibre.fgv.br/noticias/o-superavit-da-conta-petroleo-e-derivados-supera-o-dos-demais-produtos-em-outubro",
+    "icomex_pdf": "https://portalibre.fgv.br/system/files?file=divulgacao%2Freleases%2F2026-11%2FICOMEX_FGV_Press+release_Novembro2026.pdf",
+    "fgv_monitor_2026_11_18": "https://portalibre.fgv.br/noticias/economia-retraiu-02-no-terceiro-trimestre-em-comparacao-ao-segundo-de-2026"
+  },
+  "bcb_sgs_sources": [
+    {
+      "metric": "goods_exports",
+      "sgs": 22708,
+      "raw_unit": "USD millions",
+      "output_unit": "USD billions",
+      "sha256": "7f70b3fb5a1cac5ae9beb5fc605da22b96077d880b1bceb11c7c474045ccaec6",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.22708/dados?formato=json&dataInicial=01/01/2023&dataFinal=30/09/2026"
+    },
+    {
+      "metric": "goods_imports",
+      "sgs": 22709,
+      "raw_unit": "USD millions",
+      "output_unit": "USD billions",
+      "sha256": "d839070bd56663511af3d8e58ab75ae6492d78aeaa5b7222ac83bb0a8e3301ac",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.22709/dados?formato=json&dataInicial=01/01/2023&dataFinal=30/09/2026"
+    },
+    {
+      "metric": "goods_balance",
+      "sgs": 22707,
+      "raw_unit": "USD millions",
+      "output_unit": "USD billions",
+      "sha256": "4abb814bda6f415f5d8ee955e8bf1379cce86d06b54a90358aa8455445ad831c",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.22707/dados?formato=json&dataInicial=01/01/2023&dataFinal=30/09/2026"
+    },
+    {
+      "metric": "services",
+      "sgs": 22719,
+      "raw_unit": "USD millions",
+      "output_unit": "USD billions",
+      "sha256": "dc9853d66d797bbb3eaaa2a731447f0d38e6a831d533d7ba930026e858749231",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.22719/dados?formato=json&dataInicial=01/01/2023&dataFinal=30/09/2026"
+    },
+    {
+      "metric": "primary_income",
+      "sgs": 22800,
+      "raw_unit": "USD millions",
+      "output_unit": "USD billions",
+      "sha256": "871ef7ec6a28bf095f4c0aaf56e0e87de8f0ec46ad6a55ee0548fff07f49204f",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.22800/dados?formato=json&dataInicial=01/01/2023&dataFinal=30/09/2026"
+    },
+    {
+      "metric": "secondary_income",
+      "sgs": 22838,
+      "raw_unit": "USD millions",
+      "output_unit": "USD billions",
+      "sha256": "f07ffd5369ea26fdc195989521fb0da88a5a4c698d97352dc694958b3aa702ee",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.22838/dados?formato=json&dataInicial=01/01/2023&dataFinal=30/09/2026"
+    },
+    {
+      "metric": "current_account",
+      "sgs": 22701,
+      "raw_unit": "USD millions",
+      "output_unit": "USD billions",
+      "sha256": "43a4c7aacfa1b77a11c5b33ee972c01dd31a7f1ae86113a9be6c607e4e67644f",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados?formato=json&dataInicial=01/01/2023&dataFinal=30/09/2026"
+    },
+    {
+      "metric": "idp",
+      "sgs": 22885,
+      "raw_unit": "USD millions",
+      "output_unit": "USD billions",
+      "sha256": "cc6d6c497bb1a961f37f47a677e7331d60a00d3069d97fee4887a4b0670f18cb",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.22885/dados?formato=json&dataInicial=01/01/2023&dataFinal=30/09/2026"
+    }
+  ],
+  "assumption_notes": [
+    "Other goods are a BOP residual after subtracting the ANP petroleum flows; they include gas, coal, other products and coverage/valuation adjustments. They are not an official non-energy BOP decomposition.",
+    "Residual export and import rates also apply to the embedded statistical adjustments; a fixed-adjustment bridge is a future refinement.",
+    "Import volume +1% is a direct calibration reflecting weak domestic absorption and assumed currency conditions, not an estimated elasticity. No constant-real-exchange-rate assumption is imposed.",
+    "Deflator5% is an independent working assumption, not automatically IPCA5%; FX5.40 is an assumed ANNUAL AVERAGE, not the Focus December figure.",
+    "IDP includes reinvested profits. Reduced reinvested earnings may simultaneously improve primary income and lower IDP. IDP is not a measure of new FX cash or the full financing identity.",
+    "For IDP2026,88 implies Q4 of12.291bn, compared with Q4 totals10.147bn(2023),12.523bn(2024),12.561bn(2025). The composition of Q42025 was exceptional; no repetition of its negative reinvested-profit component is assumed.",
+    "Services improve2bn and primary income3bn through moderated travel/transport and profits respectively; no direct automatic mapping from Brazilian Selic to external interest payments is assumed.",
+    "Brent shock is proportional to each flow unit value, preserving its2026 ratio to Brent; that ratio is not a pure oil-quality discount.",
+    "Baseline2026 is rounded to whole USD billions at component level. Annual2027 and sensitivity calculations retain full precision before display."
+  ]
+}
