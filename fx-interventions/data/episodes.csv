@@ -1,0 +1,2 @@
+event_date,instrument,spot_usd_bn,paired_reverse_swap,amount_status,source_status,note
+2026-11-19,outright_spot_sale,1.0,false,provisional_prior_discussion,awaiting_official_auction_crosscheck,"Reported in conversation; not independently revalidated from BCB notice"
