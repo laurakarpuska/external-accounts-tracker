@@ -4,6 +4,7 @@ Acompanhamento das contas externas brasileiras: conta corrente, comércio exteri
 
 ## Notas
 
+| 19/11/2026 | [Pipeline de IDP: 2027 versus 2028](notes/2026-11-19-fdi-project-pipeline.md) | Projetos estrangeiros, estágio de execução, calendário e distinção entre anúncios, capex e IDP. |
 | Data de corte | Nota | Conteúdo |
 |---|---|---|
 | 18/11/2026 | [Exercício de projeção para 2027](notes/2026-11-18-projection-exercise.md) | Fechamento de 2026 e cenário 2027: desaceleração das importações, Brent US$63, volumes de petróleo, serviços, renda e IDP; hipóteses editáveis e cálculo reproduzível. |
