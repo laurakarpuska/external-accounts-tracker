@@ -4,14 +4,18 @@ Acompanhamento das contas externas brasileiras: conta corrente, comércio exteri
 
 ## Notas
 
-| 19/11/2026 | [Pipeline de IDP: 2027 versus 2028](notes/2026-11-19-fdi-project-pipeline.md) | Projetos estrangeiros, estágio de execução, calendário e distinção entre anúncios, capex e IDP. |
 | Data de corte | Nota | Conteúdo |
 |---|---|---|
+| 19/11/2026 | [Pipeline de IDP: 2027 versus 2028](notes/2026-11-19-fdi-project-pipeline.md) | Projetos estrangeiros, estágio de execução, calendário e distinção entre anúncios, capex e IDP. |
 | 18/11/2026 | [Exercício de projeção para 2027](notes/2026-11-18-projection-exercise.md) | Fechamento de 2026 e cenário 2027: desaceleração das importações, Brent US$63, volumes de petróleo, serviços, renda e IDP; hipóteses editáveis e cálculo reproduzível. |
 | 18/11/2026 | [Petróleo em volume e contas correntes de emergentes](notes/2026-11-18-oil-volumes-and-peers.md) | Produção e exportações físicas de petróleo em 2015–2025 e jan–set/2026; conta corrente de dez emergentes em 2019–2027, com projeções do FMI identificadas e séries em CSV. |
 | 18/11/2026 | [Box: external outlook for 2027](notes/2026-11-18-external-outlook-box.md) | Rascunho em revisão para o Year Ahead: petróleo, volumes, geopolítica, conta corrente e financiamento; fontes fora do box. |
 | 18/11/2026 | [2027: petróleo e geopolítica](notes/2026-11-18-2027-oil-geopolitics.md) | Premissa de Brent de US$89 para US$63, sensibilidade de receita e volume, Golfo, diesel, China e acesso a mercados; projeções públicas com data e horizonte. |
 | 18/11/2026 | [Brasil: contas externas e agenda para 2027](notes/2026-11-18-catch-up.md) | Séries revisadas do BC, composição do financiamento, comércio e geopolítica, Europa, comparação internacional e hipótese de trabalho para 2027. |
+
+## Atualização automática do BC
+
+O [coletor mensal SGS](data/bcb/README.md) e a [workflow do GitHub Actions](.github/workflows/update-bcb.yml) permitem baixar dados do balanço de pagamentos desde 2015, agregar os anos completos e acompanhar o acumulado do ano corrente. A primeira execução precisa ser disparada no Actions; o Excel de cenário ainda não está conectado automaticamente aos CSVs.
 
 ## FX interventions and currency flows
 
