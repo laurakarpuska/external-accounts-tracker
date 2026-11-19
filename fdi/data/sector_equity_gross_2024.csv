@@ -1,0 +1,10 @@
+year,sector_bcb_label,share_pct,reported_total_usd_bn,approx_sector_usd_bn,measure,source,verification_status
+2024,Demais serviços financeiros e atividades auxiliares,20.0,41.3,8.260,gross_equity_inflows_excluding_reinvested_earnings,BCB_RID_2025_Figure_24,official_report_rounded
+2024,Demais indústrias,19.2,41.3,7.930,gross_equity_inflows_excluding_reinvested_earnings,BCB_RID_2025_Figure_24,official_report_rounded
+2024,Demais serviços,16.8,41.3,6.938,gross_equity_inflows_excluding_reinvested_earnings,BCB_RID_2025_Figure_24,official_report_rounded
+2024,"Comércio, exceto veículos",12.5,41.3,5.163,gross_equity_inflows_excluding_reinvested_earnings,BCB_RID_2025_Figure_24,official_report_rounded
+2024,"Agricultura, pecuária e extrativa mineral",10.9,41.3,4.502,gross_equity_inflows_excluding_reinvested_earnings,BCB_RID_2025_Figure_24,official_report_rounded
+2024,"Eletricidade, gás e outras utilidades",10.1,41.3,4.171,gross_equity_inflows_excluding_reinvested_earnings,BCB_RID_2025_Figure_24,official_report_rounded
+2024,Produtos alimentícios,5.9,41.3,2.437,gross_equity_inflows_excluding_reinvested_earnings,BCB_RID_2025_Figure_24,official_report_rounded
+2024,Demais serviços de tecnologia da informação,2.8,41.3,1.156,gross_equity_inflows_excluding_reinvested_earnings,BCB_RID_2025_Figure_24,official_report_rounded
+2024,"Veículos automotores, reboques e carrocerias",1.8,41.3,0.743,gross_equity_inflows_excluding_reinvested_earnings,BCB_RID_2025_Figure_24,official_report_rounded
