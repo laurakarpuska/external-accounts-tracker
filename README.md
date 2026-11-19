@@ -12,6 +12,10 @@ Acompanhamento das contas externas brasileiras: conta corrente, comércio exteri
 | 18/11/2026 | [2027: petróleo e geopolítica](notes/2026-11-18-2027-oil-geopolitics.md) | Premissa de Brent de US$89 para US$63, sensibilidade de receita e volume, Golfo, diesel, China e acesso a mercados; projeções públicas com data e horizonte. |
 | 18/11/2026 | [Brasil: contas externas e agenda para 2027](notes/2026-11-18-catch-up.md) | Séries revisadas do BC, composição do financiamento, comércio e geopolítica, Europa, comparação internacional e hipótese de trabalho para 2027. |
 
+## FX interventions and currency flows
+
+The [FX interventions tracker](fx-interventions/README.md) records BCB intervention instruments (outright spot sales, spot-plus-reverse-swap and funding lines), event-study conventions, FX-flow research questions and the 19 November 2026 case. It contains an instrument guide, source inventory, dated notes and a reproducible analysis *scaffold*. The full historical event panel is not yet imported or independently revalidated. The project's current-account, trade and projection work remains separate.
+
 ## Organização da análise
 
 1. **Conta corrente:** bens, serviços, renda primária e renda secundária; valores em dólares e em proporção do PIB.
