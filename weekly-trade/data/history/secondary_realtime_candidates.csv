@@ -1,0 +1,6 @@
+month,week,release_date_candidate,article_date,elapsed_days_candidate,exports_mtd_usd_mn,imports_mtd_usd_mn,status,source_url
+2015-10,2,2015-10-13,2015-10-13,7,5589,4561,review_required,https://gauchazh.clicrbs.com.br/economia/noticia/2015/10/balanca-comercial-tem-superavit-de-us-1-028-bi-nas-duas-primeiras-semanas-do-mes-4876999.html
+2015-10,3,2015-10-19,2015-10-19,11,8521,7744,review_required,https://gauchazh.clicrbs.com.br/economia/noticia/2015/10/balanca-comercial-tem-deficit-de-us-250-milhoes-na-3-semana-de-outubro-4881709.html
+2016-07,2,2016-07-11,2016-07-13,6,4975,3487,review_required,https://br.advfn.com/jornal/2016/07/saldo-acumulado-pela-balanca-comercial-brasileira-ate-segunda-semana-de-julho-esta-positivo-em-1-488-bilhao-de-dolares
+2016-09,3,2016-09-19,2016-09-19,11,8820,6455,review_required,https://oparana.com.br/cotidiano/balanca-comercial-tem-superavit-de-us-23-bi-nas-tres-primeiras-semanas-do-mes/
+2020-04,1,2020-04-06,2020-04-06,3,2813,1931,"review_required; contradictory headline, MTD flows reconcile body and daily averages",https://br.advfn.com/jornal/2020/04/balanca-comercial-registrou-superavit-de-us-4-7-bilhoes-mas-recua-43-no-acumulado

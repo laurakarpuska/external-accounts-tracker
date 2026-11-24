@@ -37,3 +37,6 @@ Fontes: [SOURCES.md](SOURCES.md). Metodologia: [METHODOLOGY.md](METHODOLOGY.md).
 
 ## Historical backfill (v0.2)
 See [history README](data/history/README.md): 85 weekly-flow rows in 22 snapshots for 2025–Oct 2026, plus 7 dated/undated historical article candidates, and monthly release vintages. These are a separate layer, not automatically used for a real-time backtest. Run `python weekly-trade/backfill.py audit` offline; `python weekly-trade/backfill.py crawl --start 2023 --end 2026 --limit 100` to extend online. Full historical recovery and calendar verification remain pending.
+
+## Historical backfill (v0.3)
+The [SPE acquisition register](data/history/SPE_ACQUISITION.md) identifies the source chart since 2014 and documents requests for the original workbook, pending actual contact. Independent fallback: 103 additional weekly rows in 21 month-end tables for 2015–2019 (secondary, date of snapshot unknown), available in [history](data/history/README.md). Offline validation: `python weekly-trade/advfn_archive.py audit`. Model remains frozen; no new data promoted to the real-time backtest.
