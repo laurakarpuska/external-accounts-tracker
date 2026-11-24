@@ -62,3 +62,7 @@ As entradas estão em `data/2026-11-18-projection-inputs.json`. O comando atuali
 - [Eurostat](https://ec.europa.eu/eurostat/)
 
 Os links específicos e as séries usadas em cada análise estão na própria nota.
+
+## Weekly trade nowcast and import activity
+
+The [weekly trade tracker](weekly-trade/README.md) preserves partial releases and implements an offline-reproducible nowcast pilot, backtesting and a category-allocation kernel. See its methodology and status for the data limitations and validation requirements.

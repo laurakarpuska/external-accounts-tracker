@@ -1,0 +1,62 @@
+name: Weekly trade tracker
+on:
+  push:
+    paths:
+      - 'weekly-trade/**'
+      - '.github/workflows/weekly-trade.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '30 20 * * 1-5'
+permissions:
+  contents: read
+concurrency:
+  group: weekly-trade
+  cancel-in-progress: false
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s weekly-trade/tests -v
+      - run: python weekly-trade/tracker.py run --as-of 2026-11-24
+  capture:
+    if: github.event_name != 'push'
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Capture latest official files
+        id: capture
+        continue-on-error: true
+        run: python weekly-trade/tracker.py capture
+      - name: Persist captured source vintages
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add weekly-trade/data/
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive weekly MDIC vintage"
+            git pull --rebase
+            git push
+          fi
+      - name: Rebuild outputs
+        run: python weekly-trade/tracker.py run
+      - uses: actions/upload-artifact@v4
+        with:
+          name: weekly-trade-output
+          path: weekly-trade/output/
+      - name: Flag incomplete capture
+        if: steps.capture.outcome == 'failure'
+        run: exit 1
