@@ -34,3 +34,6 @@ A workflow GitHub Actions roda testes em três sistemas e captura em dias úteis
 4. Pendente: intervalos calibrados fora da amostra e dessazonalização em tempo real. Não fabricar banda de confiança com quatro observações.
 
 Fontes: [SOURCES.md](SOURCES.md). Metodologia: [METHODOLOGY.md](METHODOLOGY.md).
+
+## Historical backfill (v0.2)
+See [history README](data/history/README.md): 85 weekly-flow rows in 22 snapshots for 2025–Oct 2026, plus 7 dated/undated historical article candidates, and monthly release vintages. These are a separate layer, not automatically used for a real-time backtest. Run `python weekly-trade/backfill.py audit` offline; `python weekly-trade/backfill.py crawl --start 2023 --end 2026 --limit 100` to extend online. Full historical recovery and calendar verification remain pending.
