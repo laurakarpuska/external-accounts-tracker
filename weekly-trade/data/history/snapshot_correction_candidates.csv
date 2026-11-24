@@ -1,0 +1,2 @@
+month,week,field,original_value_usd_mn,candidate_value_usd_mn,candidate_release_date,status,reason,source_url
+2016-09,4,imports_usd_mn,3920,3020,2016-09-26,review_required,Preliminary release value reconciles month total but closing vintage remains unverified,https://www.jornaldocomercio.com/_conteudo/2016/09/economia/522980-superavit-da-balanca-comercial-na-4-semana-de-setembro-e-de-us-690-milhoes.html
