@@ -25,6 +25,16 @@ jobs:
           python-version: '3.11'
       - run: python -m unittest discover -s weekly-trade/tests -v
       - run: python weekly-trade/tracker.py run --as-of 2026-11-24
+      - name: Render profile charts
+        if: runner.os == 'Linux'
+        run: |
+          python -m pip install -r weekly-trade/requirements-charts.txt
+          python weekly-trade/plot_weekly_profiles.py --input weekly-trade/output/weekly-profile/chart_data.json --out weekly-trade/output/weekly-profile
+      - uses: actions/upload-artifact@v4
+        if: runner.os == 'Linux'
+        with:
+          name: weekly-trade-test-output
+          path: weekly-trade/output/
   capture:
     if: github.event_name != 'push'
     needs: test
@@ -53,6 +63,10 @@ jobs:
           fi
       - name: Rebuild outputs
         run: python weekly-trade/tracker.py run
+      - name: Render profile charts
+        run: |
+          python -m pip install -r weekly-trade/requirements-charts.txt
+          python weekly-trade/plot_weekly_profiles.py --input weekly-trade/output/weekly-profile/chart_data.json --out weekly-trade/output/weekly-profile
       - uses: actions/upload-artifact@v4
         with:
           name: weekly-trade-output

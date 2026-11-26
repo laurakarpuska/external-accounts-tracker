@@ -1,4 +1,4 @@
-# Methodology — v0.1 (2026-11-24)
+# Methodology — v0.4 (2026-11-26)
 
 ## 1. Modelo primeiro
 Fluxos aduaneiros MDIC (FOB US$ milhões), não balanço de pagamentos BCB. Para mês m, vintage v, fluxo f∈{X,M}, A é o acumulado publicado, d dias úteis decorridos, D dias úteis totais. Estimar X e M separadamente; S=X-M. Não dividir saldo diretamente (pode ser negativo).
@@ -20,3 +20,6 @@ weekly CSV `cell,value_usd_mn` (cada célula única, somente importação, acumu
 
 ## 5. Reprodutibilidade
 Sem paths absolutos ou dependências externas no núcleo; CSV UTF-8, datas ISO, US$ milhões, código e fontes versionados. Scripts não silenciam erros de schema. API captura atual não substitui vintage anterior. CLI executável sem Excel/R/MATLAB e sem credenciais; workflow mantém coleta separada de avaliação. Rede bloqueada no ambiente em que v0.1 foi escrito: testes de integração online e inspeção de planilhas reais pendentes.
+## Extensão v0.4: perfil semanal por progresso dos dias úteis
+
+Desde 26/11/2026, o modelo P de [WEEKLY_PROFILE.md](WEEKLY_PROFILE.md) acrescenta um perfil aprendido em meses completos à extrapolação B0. A especificação e a avaliação do perfil estão documentadas nesse arquivo; o histórico reconstruído permanece separado da avaliação com divulgações datadas abaixo. `tracker.py run` gera as duas camadas e usa `exports_profile`/`imports_profile` no ponto corrente do gráfico mensal.

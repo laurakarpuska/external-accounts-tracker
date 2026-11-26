@@ -1,0 +1,2 @@
+# Optional: the numerical model and tests use only the Python standard library.
+matplotlib==3.10.8

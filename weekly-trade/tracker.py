@@ -327,7 +327,7 @@ def svg_chart(path,closed,predictions,as_of):
             x,y=float(r[FLOWS[0]])/1000,float(r[FLOWS[1]])/1000
             kind="actual"
         elif latest and mon==latest["month"]:
-            x,y=latest["exports_h"]/1000,latest["imports_h"]/1000
+            x,y=latest.get("exports_profile",latest["exports_h"])/1000,latest.get("imports_profile",latest["imports_h"])/1000
             kind="nowcast"
         else:
             continue
@@ -375,6 +375,21 @@ def run(data,output,as_of):
     if selected[-1]["month"] not in cal:
         raise ValueError("Latest weekly release missing official/provisional calendar")
     pred=[predict(r,valid,closed,cal) for r in valid]
+    # Historical profiles are a research extension; keep the genuine-vintage
+    # benchmark columns and their backtest separate from reconstructed history.
+    from weekly_profile import build_report
+    history_files=("advfn_month_end.csv","advfn_coverage.csv","weekly_snapshots.csv","monthly_2026_snapshots.csv")
+    profile_rows={}
+    if all((data/"history"/name).exists() for name in history_files):
+        report=build_report(data,output/"weekly-profile",as_of,weekly=valid,cal=cal)
+        profile_rows={(r["month"],r["release_date"]):r for r in report["live"]}
+    for p in pred:
+        profile=profile_rows.get((p["month"],p["release_date"]))
+        p["exports_profile"]=profile["PX"] if profile else p["exports_b0"]
+        p["imports_profile"]=profile["PM"] if profile else p["imports_b0"]
+        p["balance_profile"]=p["exports_profile"]-p["imports_profile"]
+        p["profile_training_months"]=profile["training_months"] if profile else 0
+        p["profile_method"]=profile["method"] if profile else "B0_fallback"
     write(output/"nowcasts.csv",pred,list(pred[0]))
     first=closes_as_of(closed,as_of,first=True)
     bt=[]

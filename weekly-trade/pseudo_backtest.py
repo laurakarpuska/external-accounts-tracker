@@ -5,12 +5,12 @@ import statistics
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-def read(name):
-    with (ROOT / "data/history" / name).open(encoding="utf-8-sig", newline="") as f:
+def read(name, history_dir=None):
+    with ((history_dir or ROOT / "data/history") / name).open(encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
 
-def load():
-    a, c, b, m = [read(n) for n in ("advfn_month_end.csv", "advfn_coverage.csv", "weekly_snapshots.csv", "monthly_2026_snapshots.csv")]
+def load(history_dir=None):
+    a, c, b, m = [read(n, history_dir) for n in ("advfn_month_end.csv", "advfn_coverage.csv", "weekly_snapshots.csv", "monthly_2026_snapshots.csv")]
     groups = []
     for r in c:
         if r["status"] != "rounding_reconciled":

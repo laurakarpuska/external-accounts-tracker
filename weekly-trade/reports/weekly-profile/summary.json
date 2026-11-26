@@ -1,0 +1,145 @@
+{
+  "as_of": "2026-11-26",
+  "complete_months": 23,
+  "weekly_rows": 113,
+  "initial_training_months": 12,
+  "test_months": 11,
+  "forecast_points": 43,
+  "design": {
+    "progress_bins": 5,
+    "shrink_months": 12,
+    "tuned_on_test": false
+  },
+  "evaluation": "reconstructed chronological backtest, not a real-time vintage test",
+  "scores": [
+    {
+      "week": "all",
+      "flow": "X",
+      "model": "B0",
+      "n": 43,
+      "months": 11,
+      "mae": 1550.5423188008099,
+      "rmse": 2492.473700099106,
+      "bias": 576.25297016495
+    },
+    {
+      "week": "all",
+      "flow": "X",
+      "model": "P",
+      "n": 43,
+      "months": 11,
+      "mae": 1514.4709269233522,
+      "rmse": 2429.811343134125,
+      "bias": 329.3427117790694
+    },
+    {
+      "week": "all",
+      "flow": "M",
+      "model": "B0",
+      "n": 43,
+      "months": 11,
+      "mae": 911.1757612372669,
+      "rmse": 1429.722201829667,
+      "bias": 181.91107030804088
+    },
+    {
+      "week": "all",
+      "flow": "M",
+      "model": "P",
+      "n": 43,
+      "months": 11,
+      "mae": 867.0384303372623,
+      "rmse": 1394.3793625027447,
+      "bias": -10.857482230388108
+    },
+    {
+      "week": "all",
+      "flow": "S",
+      "model": "B0",
+      "n": 43,
+      "months": 11,
+      "mae": 1311.5192029033797,
+      "rmse": 2446.257541480699,
+      "bias": 394.3418998569092
+    },
+    {
+      "week": "all",
+      "flow": "S",
+      "model": "P",
+      "n": 43,
+      "months": 11,
+      "mae": 1288.2066931890495,
+      "rmse": 2406.0750284839523,
+      "bias": 340.2001940094575
+    }
+  ],
+  "latest": {
+    "month": "2026-11",
+    "release_date": "2026-11-23",
+    "week": 3,
+    "elapsed_days": 13,
+    "total_days": 19,
+    "calendar_status": "provisional_calendar",
+    "source_type": "official_html",
+    "training_months": 23,
+    "method": "P",
+    "B0X": 34635.39230769231,
+    "PX": 34324.07499703512,
+    "B0M": 25429.600000000002,
+    "PM": 24998.246507070493,
+    "PS": 9325.828489964624,
+    "B0S": 9205.792307692307
+  },
+  "latest_news": [
+    {
+      "month": "2026-11",
+      "release_date": "2026-11-23",
+      "previous_release_date": "2026-11-16",
+      "previous_elapsed_days": 9,
+      "elapsed_days": 13,
+      "week": 3,
+      "flow": "X",
+      "kind": "net_cumulative_news_including_revisions_and_rounding",
+      "calendar_status": "provisional_calendar",
+      "observed_increment": 8497.900000000001,
+      "expected_increment": 6664.734265207178,
+      "news_usd_mn": 1833.165734792823,
+      "news_pct": 27.505458760190162,
+      "forecast_before": 31668.914912680648,
+      "forecast_after": 34324.07499703512,
+      "forecast_revision": 2655.1600843544725,
+      "previous_forecast_recorded": 31668.914912680648,
+      "profile_revision": 0.0,
+      "total_forecast_revision": 2655.1600843544693
+    },
+    {
+      "month": "2026-11",
+      "release_date": "2026-11-23",
+      "previous_release_date": "2026-11-16",
+      "previous_elapsed_days": 9,
+      "elapsed_days": 13,
+      "week": 3,
+      "flow": "M",
+      "kind": "net_cumulative_news_including_revisions_and_rounding",
+      "calendar_status": "provisional_calendar",
+      "observed_increment": 5399.200000000001,
+      "expected_increment": 5336.421343095833,
+      "news_usd_mn": 62.77865690416729,
+      "news_pct": 1.176418668390741,
+      "forecast_before": 24908.049466938006,
+      "forecast_after": 24998.246507070493,
+      "forecast_revision": 90.19704013248752,
+      "previous_forecast_recorded": 24908.049466938006,
+      "profile_revision": 0.0,
+      "total_forecast_revision": 90.19704013248702
+    }
+  ],
+  "input_sha256": {
+    "history/advfn_coverage.csv": "17d07631242cb216ae7728fad43bbd65418229b729f34c77193e3eb51e15c7e2",
+    "history/advfn_month_end.csv": "dda3d30ce30f7af1c721697a5a54ffa8cd4aa858c070f66d9381c61a41463e8d",
+    "history/monthly_2026_snapshots.csv": "e0db4630d3fcd21bb58d936d3349f741e3930cc09987b27d9d78656476600e09",
+    "history/weekly_snapshots.csv": "f2fa3f9274262ec620b889bc5b7dae1a34fbceb4a73c2450db1bbd037a152fda",
+    "weekly_seed.csv": "ee3c811ef4e5a6b9a389f1efcf02bc2a5389000986dc8abe59849722aa3bbe42",
+    "calendar.csv": "da78f67600e94e7751aa42949bcf40cb641d02575755497c807435115a56c562"
+  }
+}

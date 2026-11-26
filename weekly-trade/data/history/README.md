@@ -1,6 +1,6 @@
 # Historical backfill — cut-off 2026-11-24
 
-This is a separate research data layer. **None of these rows is read by tracker.py's live real-time model.** No date is assigned to third-party snapshots unless it is evidenced by their publication. No missing weeks are filled.
+This is a research data layer. **Since v0.4 (2026-11-26), complete reconciled months train the reconstructed weekly-profile extension called by tracker.py. They are not promoted to its genuine-vintage backtest.** See [weekly-profile methodology](../../WEEKLY_PROFILE.md). No date is assigned to third-party snapshots unless it is evidenced by their publication. No missing weeks are filled.
 
 ## Recovered data
 - `weekly_snapshots.csv`: 85 individual weekly-flow observations in 22 month snapshots, January 2025–October 2026. 15 rows from dated official SECEX monthly releases for August, September and October 2026, 70 from PortalBrasil's 2025/2026 archived tables. The latter are explicitly secondary, and often partial; source pages display evolving/undated snapshots. A month represented is NOT a fully recovered month. All weekly figures are in US$ million, not cumulative. Source date (when known), source URL, retrieval date, original reported daily averages and inferred days are preserved.
@@ -30,7 +30,7 @@ Run again to process remaining discoveries. `--refresh` re-fetches intentionally
 1. Obtain MDIC calendar workbook (official link on [raw data page](https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/estatisticas/base-de-dados-bruta)). Verify business days and period cutoffs before promotion.
 2. Resolve publication date, later edit, amounts and precision against release schedule/contemporaneous reporting. Missing dates remain unknown. Official release notices with only a mutable link are NOT a vintage.
 3. Collect genuine archives via web archive CDX for both old/new domains and historical paths, respecting access policies; prioritize original HTML/summary spreadsheet. Explore Ministry of Finance/SPE internal weekly series (published chart is evidence of a series, not evidence of its vintage policy). Ask for raw figures, cutoff, revisions, and coverage. No claim of recovery for 2015–2022.
-4. Promote only reviewed MTD releases with verified date, business-day denominator and source to the live weekly CSV; label reconstructions distinctly and evaluate sensitivity to rounding/revisions. Retain snapshot flows for ex-post seasonal-profile work only. Do not fit H or add model complexity yet.
+4. Promote only reviewed MTD releases with verified date, business-day denominator and source to the live weekly CSV; label reconstructions distinctly and evaluate sensitivity to rounding/revisions. The earlier hold on model development was superseded by the user's instruction to build with the available history: v0.4 now fits a parsimonious pooled profile to complete reconciled snapshots and evaluates it in a chronological reconstruction. This is not a true historical-vintage test.
 
 ## Sources
 - [PortalBrasil 2025](https://portalbrasil.net/indices/balanca-comercial-brasileira/balanca-comercial-brasileira-2025/), [2026](https://portalbrasil.net/indices/balanca-comercial-brasileira/balanca-comercial-brasileira-2026/): month archives found with weekly tables. 2022–24 annual pages inspected contain only monthly tables; no weekly observations claimed there.
