@@ -1,5 +1,33 @@
 # Brazil Weekly Trade Tracker (v0.4)
 
+## Start here — project handoff (1 December 2026)
+
+**Objective:** forecast monthly Brazilian customs exports (X), imports (M) and trade balance (X−M) after each weekly SECEX release. This is distinct from BCB balance-of-payments trade.
+
+**Research intern:** start with [TASK.md](TASK.md). The priority is historical data expansion and validation, not model redesign.
+
+| Component | Location |
+|---|---|
+| Main CLI and live pilot | [tracker.py](tracker.py) |
+| Weekly profile model P | [weekly_profile.py](weekly_profile.py) |
+| Benchmark and methodology | [METHODOLOGY.md](METHODOLOGY.md), [WEEKLY_PROFILE.md](WEEKLY_PROFILE.md) |
+| Historical acquisition and audit | [backfill.py](backfill.py), [advfn_archive.py](advfn_archive.py) |
+| Historical data inventory | [data/history/README.md](data/history/README.md) |
+| SPE acquisition lead | [SPE_ACQUISITION.md](data/history/SPE_ACQUISITION.md) |
+| Baseline figures, predictions and scores | [reports/weekly-profile/README.md](reports/weekly-profile/README.md) |
+| Source inventory | [SOURCES.md](SOURCES.md) |
+
+### Model and status
+
+B0 extrapolates the accumulated flow A using elapsed business days d and total business days D: forecast = A × D/d. P replaces d/D with a regularized cumulative share learned from earlier complete months. Estimate X and M separately. The profile uses five equal business-day-progress bins and shrinkage toward a uniform profile. The H alternative is retained in the tracker; see methodology.
+
+The 26 November baseline uses 23 reconciled months (113 weeks), with 12 initial training months and 43 pre-close forecasts across 11 test months. Reconstructed MAE (US$ million): X 1550.54 → 1514.47; M 911.18 → 867.04; balance 1311.52 → 1288.21 (B0 → P). Gains are modest and not uniform across horizons. These are not genuine real-time vintage results.
+
+Last archived partial in that report: 23 November 2026; P forecasts X 34.32, M 25.00 and balance 9.33 (US$ billion), conditional on a provisional 19-business-day calendar. Do not treat these as updated December 1 forecasts.
+
+**Main blocker:** limited, discontinuous history and few verified original release vintages. Secondary month-end snapshots may train reconstructed profiles but cannot establish what was known at each historical release. Online collection and calendar verification remain open; no fresh execution was performed during this documentation review.
+
+
 ## Perfil semanal implementado — 26/11/2026
 
 O nowcaster agora empilha os fluxos semanais de **23 meses completos (113 semanas)**, ajusta pelo número de dias úteis e estima um perfil ao longo do mês. O fechamento projetado é o acumulado observado dividido pela parcela esperada do mês já transcorrido. O teste cronológico usa 12 meses iniciais de treino e 43 projeções em 11 meses seguintes; o histórico é reconstruído, não um arquivo de vintages semanais em tempo real.
