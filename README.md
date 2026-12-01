@@ -1,5 +1,12 @@
 # External Accounts Tracker
 
+## Start here — weekly and monthly trade nowcasting
+
+- [Weekly trade project README](weekly-trade/README.md): model, data, results and reproduction instructions.
+- [TASK.md — historical data expansion](weekly-trade/TASK.md): research intern handoff and acceptance criteria.
+- [Baseline charts and results](weekly-trade/reports/weekly-profile/README.md): versioned 26 November 2026.
+
+
 Acompanhamento das contas externas brasileiras: conta corrente, comércio exterior, financiamento e comparação internacional.
 
 ## Notas
