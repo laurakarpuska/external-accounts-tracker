@@ -1,5 +1,14 @@
 # Brazil Weekly Trade Tracker (v0.4)
 
+## December 4, 2026 — November closure and dashboard (research branch)
+
+- [November release and archived forecast evaluation](reports/releases/2026-12-04-november-close.json): observed X=US$35.036bn, M=US$27.372bn, S=US$7.664bn, at contemporary press precision. Recorded availability date 2026-12-04; verify against detailed official consolidated workbook before treating as final exact precision.
+- [Open standalone HTML dashboard](reports/releases/2026-12-04-dashboard.html) (view via GitHub Pages or download/open HTML): November actual versus the previously archived P and B0 forecasts and two explicitly non-model December benchmarks.
+- P as archived for November 23: X=34.324, M=24.998, balance=9.326 (US$bn). P signed errors (forecast − actual): X=−0.712, M=−2.374, S=+1.662. B0 signed errors X=−0.401, M=−1.942, S=+1.542.
+- **No December weekly nowcast yet.** P requires an actual December partial release. Carry-November and prior-year November-to-December growth are descriptive benchmarks, not P. Latest reconstructed-profile backtest remains the November 26, 2026 baseline; no new profile backtest or test-suite run is claimed.
+- **Important:** November's closing monthly X/M is added to `data/monthly_seed.csv`, **not** to the weekly training sample. No weekly breakdown from the same verified consolidated snapshot has been added. November P vintage (23 November) remains frozen and is not re-estimated with November closure information. December benchmark values are preliminary; review comparators for data revisions.
+
+
 ## Start here — project handoff (1 December 2026)
 
 **Objective:** forecast monthly Brazilian customs exports (X), imports (M) and trade balance (X−M) after each weekly SECEX release. This is distinct from BCB balance-of-payments trade.

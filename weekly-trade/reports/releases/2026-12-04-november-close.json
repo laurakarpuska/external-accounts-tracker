@@ -1,0 +1,93 @@
+{
+  "generated_date": "2026-12-04",
+  "target_month": "2026-11",
+  "available_date": "2026-12-04",
+  "status": "reported_consolidated_monthly_release_press_precision_usd_mn",
+  "source_url": "https://economia.uol.com.br/noticias/redacao/2026/12/04/balanca-comercial-novembro-2026.ghtm",
+  "official_revalidation_url": "https://balanca.mdic.gov.br/balanca/publicacoes_dados_consolidados/pg.html",
+  "units": "USD millions FOB",
+  "actual": {
+    "x": 35036,
+    "m": 27372,
+    "s": 7664
+  },
+  "vintage_provenance": "weekly-trade/reports/weekly-profile/live_nowcasts.csv archived 2026-11-26",
+  "pre_close_profile_vintages": [
+    {
+      "release": "2026-11-09",
+      "week": 1,
+      "px": 26823.89573330911,
+      "pm": 21854.340888425315,
+      "ps": 4969.554844883794
+    },
+    {
+      "release": "2026-11-16",
+      "week": 2,
+      "px": 31668.914912680648,
+      "pm": 24908.049466938006,
+      "ps": 6760.865445742642
+    },
+    {
+      "release": "2026-11-23",
+      "week": 3,
+      "px": 34324.07499703512,
+      "pm": 24998.246507070493,
+      "ps": 9325.828489964624
+    }
+  ],
+  "final_pre_close": {
+    "release": "2026-11-23",
+    "P": {
+      "x": 34324.07499703512,
+      "m": 24998.246507070493,
+      "s": 9325.828489964624
+    },
+    "B0": {
+      "x": 34635.39230769231,
+      "m": 25429.6,
+      "s": 9205.792307692307
+    }
+  },
+  "signed_error_forecast_minus_actual": {
+    "P": {
+      "x": -711.9250029648829,
+      "m": -2373.753492929507,
+      "s": 1661.8284899646242
+    },
+    "B0": {
+      "x": -400.60769230769074,
+      "m": -1942.4000000000015,
+      "s": 1541.792307692307
+    }
+  },
+  "december_2026": {
+    "status": "pre_first_weekly_release_benchmarks_not_model_P",
+    "prior_2025": {
+      "november": {
+        "x": 28164.8,
+        "m": 22404.3
+      },
+      "december": {
+        "x": 30710.2,
+        "m": 21385.3
+      }
+    },
+    "unchanged_november": {
+      "x": 35036,
+      "m": 27372,
+      "s": 7664
+    },
+    "seasonal_2025_month_to_month_ratio": {
+      "x": 38202.3862125774,
+      "m": 26127.057377378453,
+      "s": 12075.32883519895
+    },
+    "notes": "Seasonal comparator is NOT the weekly profile P forecast; potential November import one-offs make it fragile."
+  },
+  "caveats": [
+    "November pre-close vintages were reconstructed from published partials and later archived on 2026-11-26; not all are original as-of snapshots.",
+    "Monthly closure figures are reported by contemporary coverage of MDIC and should be reconciled against official downloadable detailed files upon availability.",
+    "Do not add November to profile training without a full same-snapshot weekly breakdown and calendar validation.",
+    "No December weekly release as of 2026-12-04; model P monthly nowcast cannot be produced without a December partial."
+  ]
+}

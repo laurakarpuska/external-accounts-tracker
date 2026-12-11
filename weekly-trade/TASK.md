@@ -1,5 +1,18 @@
 # TASK — Historical trade data expansion
 
+## December 4, 2026 — next release priorities
+
+- [x] Preserve the November 23 P and B0 forecast values in a dated November close evaluation artifact; never retrospectively refit the November forecasts.
+- [x] Record the November 2026 month-end X/M at reported press precision with a date-of-availability and reconciliation caveat.
+- [x] Publish a standalone comparison dashboard for November forecast errors and December benchmark scenarios.
+- [ ] Verify the November month-end numbers against the original MDIC detailed consolidated XLSX/CSV, including rounding and revisions, and update provenance accordingly.
+- [ ] Collect original consolidated weekly breakdown for November (single coherent snapshot, no mixing) and verify 19-business-day calendar before appending the month to profile training.
+- [ ] Collect first actual December weekly vintage, calendar and publication date. Only then compute December P/B0 forecast with pre-vintage information; do not present seasonal comparator as the weekly forecast.
+- [ ] Re-run the entire tracker and profile scripts, unit tests and publication charts once original official weekly breakdown is validated. Save command, timestamp, hashes, exact model predictions and model performance report.
+- [ ] Expand and audit historical vintage coverage and generate a real-time vintage-only holdout with explicit sample size; the existing 43 predictions remain a reconstructed-history diagnostic.
+- [ ] Automate dashboard rendering from the machine-readable release JSON rather than manually encoding published values in HTML; assert numerical consistency between dashboard, source data and generated figures.
+
+
 Owner: research intern. Scope: data acquisition and validation, not model redesign. Baseline: v0.4, 26 November 2026. Target: 2015–2026 at minimum if available; seek 2014 and earlier where feasible. Report actual coverage, not assumed coverage.
 
 ## 1. Inventory and reproduce

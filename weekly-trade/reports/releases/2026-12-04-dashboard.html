@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brazil Trade Nowcast | November 2026</title>
+<style>
+:root{color-scheme:light;font-family:Inter,Arial,sans-serif;background:#f5f7fa;color:#17283c}*{box-sizing:border-box}body{max-width:1100px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:27px;letter-spacing:-.7px;margin:10px 0}h2{font-size:18px;margin:0 0 15px}p{color:#56687a;font-size:14px;line-height:1.5}
+.eyebrow{font-size:11px;letter-spacing:1.6px;font-weight:800;color:#397ca4}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card,.panel{background:white;border:1px solid #e0e7ec;border-radius:12px;padding:20px}.card .label{font-size:13px;color:#617386}.card .value{font-size:34px;font-weight:750;margin:9px 0}.card small{color:#5b6d80}.layout{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}.panel{overflow:hidden}.full{grid-column:1/-1}.table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:11px 8px;border-bottom:1px solid #e9eef2;text-align:right}th:first-child,td:first-child{text-align:left}th{font-size:11px;color:#607182}tr:last-child td{font-weight:750}.legend{font-size:12px;color:#637589;margin-bottom:12px}.note{font-size:12px;color:#6b7d8e}.nav{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}.pill{background:#eaf2f9;border-radius:99px;color:#205e88;padding:6px 10px;font-size:12px;font-weight:650}svg{max-width:100%;height:auto}a{color:#226c9b}@media(max-width:700px){.grid,.layout{grid-template-columns:1fr}.full{grid-column:auto}}
+</style></head><body>
+<div class="nav"><span class="eyebrow">BRAZIL ECONOMIC RESEARCH • TRADE MONITOR</span><span class="pill">December 4, 2026 vintage</span></div>
+<h1>Brazil Trade Balance — Nowcast Monitor</h1>
+<p>Monthly customs trade (MDIC / SECEX), US$ billion FOB. November is a released outcome; December has benchmarks only, not a P-model weekly nowcast.</p>
+<div class="grid">
+<section class="card"><div class="label">NOVEMBER EXPORTS</div><div class="value">35.04</div><small>Previous P forecast: 34.32</small></section>
+<section class="card"><div class="label">NOVEMBER IMPORTS</div><div class="value">27.37</div><small>Previous P forecast: 25.00</small></section>
+<section class="card"><div class="label">NOVEMBER TRADE SURPLUS</div><div class="value">7.66</div><small>Previous P forecast: 9.33</small></section>
+</div>
+<div class="layout">
+<section class="panel"><h2>Forecast versus outcome</h2><div class="legend">November 2026 • US$ bn • archived November 23 forecast</div><div id="bar"></div><p class="note">P and B0 refer to the last archived pre-close forecast. Signed error = forecast less actual.</p></section>
+<section class="panel"><h2>Evolution of the P forecast</h2><div class="legend">November 2026 • US$ bn • reconstructed pre-close vintages</div><div id="lines"></div><p class="note">November 9, 16, 23 vintages were recalculated from dated partial releases and archived November 26; not a contemporaneous published forecast series.</p></section>
+<section class="panel full"><h2>Forecast errors — November 23 vintage</h2><table class="table"><thead><tr><th>Series</th><th>Actual</th><th>P forecast</th><th>P error</th><th>B0 forecast</th><th>B0 error</th></tr></thead><tbody>
+<tr><td>Exports</td><td>35.04</td><td>34.32</td><td>−0.71</td><td>34.64</td><td>−0.40</td></tr>
+<tr><td>Imports</td><td>27.37</td><td>25.00</td><td>−2.37</td><td>25.43</td><td>−1.94</td></tr>
+<tr><td>Balance</td><td>7.66</td><td>9.33</td><td>+1.66</td><td>9.21</td><td>+1.54</td></tr>
+</tbody></table></section>
+<section class="panel full"><h2>December 2026 — benchmark scenarios, not yet a weekly model nowcast</h2><div id="dec"></div><p class="note">B1: November level carried forward. B2: November actual multiplied by the December/November 2025 ratio separately for X and M (2025 comparative data require periodic source reconciliation). November import composition may create base-effect distortions. Do not interpret either as an econometric prediction interval.</p></section>
+</div>
+<p>Sources: <a href="https://balanca.mdic.gov.br/balanca/pg_principal_bc/principais_resultados.html">MDIC weekly</a> · <a href="https://balanca.mdic.gov.br/balanca/publicacoes_dados_consolidados/pg.html">MDIC monthly</a> · <a href="../../releases/2026-12-04-november-close.json">Reproducible data and methodology notes</a>. Research output; source values rounded to press precision. November is not yet incorporated into P training.</p>
+<script>
+const NS="http://www.w3.org/2000/svg";function el(t,a={},txt){let x=document.createElementNS(NS,t);Object.entries(a).forEach(([k,v])=>x.setAttribute(k,v));if(txt!==undefined)x.textContent=txt;return x}
+function mount(id,draw){let s=el("svg",{viewBox:"0 0 500 250",role:"img","aria-label":id});draw(s);document.getElementById(id).append(s)}
+function text(s,x,y,t,color="#506377",sz=12){s.append(el("text",{x,y,fill:color,"font-size":sz,"font-family":"Arial"},t))}
+function rect(s,x,y,w,h,fill){s.append(el("rect",{x,y,width:w,height:h,rx:3,fill}))}
+const groups=[["X",35.036,34.324],["M",27.372,24.998],["S",7.664,9.326]];
+mount("bar",s=>{groups.forEach(([label,a,p],i)=>{let y=20+i*74;text(s,6,y+12,label);rect(s,45,y,400*a/40,17,"#a2b3c1");rect(s,45,y+24,400*p/40,17,"#2678a5");text(s,450,y+14,a.toFixed(2));text(s,450,y+38,p.toFixed(2))});text(s,45,247,"Grey = realized   Blue = P forecast","#64758a",12)});
+mount("lines",s=>{let series=[["Exports",[26.824,31.669,34.324,35.036],"#2478a4"],["Imports",[21.854,24.908,24.998,27.372],"#d18d42"],["Balance",[4.970,6.761,9.326,7.664],"#8193a7"]];let sx=i=>65+i*130,sy=v=>220-v*5.3;for(let v=0;v<=40;v+=10){let y=sy(v);s.append(el("line",{x1:52,y1:y,x2:465,y2:y,stroke:"#e6eaee"}));text(s,7,y+4,String(v))}series.forEach(([name,vals,c])=>{s.append(el("polyline",{points:vals.map((v,i)=>sx(i)+","+sy(v)).join(" "),fill:"none",stroke:c,"stroke-width":2.5}));vals.forEach((v,i)=>s.append(el("circle",{cx:sx(i),cy:sy(v),r:4,fill:c}))) });["Nov 9","Nov 16","Nov 23","Actual"].forEach((l,i)=>text(s,sx(i)-22,241,l));text(s,265,14,"X / M / S", "#506377")});
+mount("dec",s=>{let data=[["Exports",35.036,38.202],["Imports",27.372,26.127],["Balance",7.664,12.075]];data.forEach(([label,a,b],i)=>{let y=12+i*74;text(s,5,y+10,label);rect(s,80,y,350*a/42,17,"#a2b3c1");rect(s,80,y+23,350*b/42,17,"#2678a5");text(s,445,y+13,a.toFixed(2));text(s,445,y+37,b.toFixed(2))});text(s,80,248,"Grey = unchanged November   Blue = seasonal comparator","#607182")});
+</script></body></html>
