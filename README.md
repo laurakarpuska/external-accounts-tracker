@@ -13,6 +13,7 @@ Acompanhamento das contas externas brasileiras: conta corrente, comércio exteri
 
 | Data de corte | Nota | Conteúdo |
 |---|---|---|
+| 28/12/2026 | [External outlook update](notes/2026-12-28-external-outlook.md) | November BCB data, a data-only revision to the 2026–27 exercise, and financing coverage. |
 | 19/11/2026 | [Pipeline de IDP: 2027 versus 2028](notes/2026-11-19-fdi-project-pipeline.md) | Projetos estrangeiros, estágio de execução, calendário e distinção entre anúncios, capex e IDP. |
 | 18/11/2026 | [Exercício de projeção para 2027](notes/2026-11-18-projection-exercise.md) | Fechamento de 2026 e cenário 2027: desaceleração das importações, Brent US$63, volumes de petróleo, serviços, renda e IDP; hipóteses editáveis e cálculo reproduzível. |
 | 18/11/2026 | [Petróleo em volume e contas correntes de emergentes](notes/2026-11-18-oil-volumes-and-peers.md) | Produção e exportações físicas de petróleo em 2015–2025 e jan–set/2026; conta corrente de dez emergentes em 2019–2027, com projeções do FMI identificadas e séries em CSV. |
@@ -73,3 +74,7 @@ Os links específicos e as séries usadas em cada análise estão na própria no
 ## Weekly trade nowcast and import activity
 
 The [weekly trade tracker](weekly-trade/README.md) preserves partial releases and implements an offline-reproducible nowcast pilot, backtesting and a category-allocation kernel. See its methodology and status for the data limitations and validation requirements.
+
+## December projection update
+
+Run `python scripts/update_external_projection_20261228.py` to regenerate the [updated tables](notes/2026-12-28-projection-tables.md) and results. The [outlook](notes/2026-12-28-external-outlook.md) documents the data-only revision and financing caveats. The November exercise remains available unchanged.
